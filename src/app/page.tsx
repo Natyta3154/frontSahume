@@ -14,7 +14,8 @@ import React from "react";
 import { Product } from "@/lib/types";
 import { Badge } from "@/components/ui/badge";
 
-const API_BASE_URL_GOOGLE = process.env.NEXT_PUBLIC_API_BASE_URL_GOOGLE;
+//const API_BASE_URL_GOOGLE = process.env.NEXT_PUBLIC_API_BASE_URL_GOOGLE;
+const LOCAL_HOST_API_RENDER = process.env.NEXT_PUBLIC_API_BASE_URL;
 
 export default function Home() {
 
