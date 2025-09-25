@@ -13,6 +13,6 @@
     }
   ],
   "env": {
-    "NEXT_PUBLIC_API_URL": "https://appsahumerio-600919214176.us-central1.run.app/productos/listado"
+    "NEXT_PUBLIC_API_URL": "https://appsahumerio-600919214176.us-central1.run.app"
   }
 }
